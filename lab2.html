@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration</h1>
+        <p>Welcome to the student registration page.</p>
+    </header>
+
+    <nav>
+        <a href="#">Student Details</a> |
+        <a href="#">Registration Form</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Student Details</h2>
+
+            <table border="1">
+                <caption>Student Information</caption>
+
+                <thead>
+                    <tr>
+                        <th>S.N.</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th colspan="2">Academic Information</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ram Sharma</td>
+                        <td>ram@gmail.com</td>
+                        <td>BSc CSIT</td>
+                        <td>5th Semester</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Sita Rai</td>
+                        <td>sita@gmail.com</td>
+                        <td>BCA</td>
+                        <td>3rd Semester</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Hari Thapa</td>
+                        <td>hari@gmail.com</td>
+                        <td>BSc CSIT</td>
+                        <td>4th Semester</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Gita Karki</td>
+                        <td>gita@gmail.com</td>
+                        <td>BIM</td>
+                        <td>2nd Semester</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Ramesh Adhikari</td>
+                        <td>ramesh@gmail.com</td>
+                        <td>BCA</td>
+                        <td>5th Semester</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" minlength="3" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                 required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label>Gender:</label><br>
+
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="program">Program:</label><br>
+
+                <select id="program" name="program" required>
+                    <option value="">Select Program</option>
+                    <option value="BSc CSIT">BSc CSIT</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BIM">BIM</option>
+                    <option value="BIT">BIT</option>
+                </select>
+                <br><br>
+
+                <label>Interests:</label><br>
+
+                <input type="checkbox" id="coding" name="interest" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="interest" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="interest" value="Music">
+                <label for="music">Music</label>
+                <br><br>
+
+                <label for="address">Address:</label><br>
+
+                <textarea id="address" name="address"
+                rows="4" cols="30" minlength="5" required></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Web Technology Practical - Lab 2</p>
+    </footer>
+
+</body>
+</html>
