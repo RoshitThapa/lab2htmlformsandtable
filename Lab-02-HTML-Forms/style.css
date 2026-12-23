@@ -3,11 +3,43 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f0f4f8;
     color: #333;
+    margin: 0;
 }
 
-h1 {
-    color: blue;
+header {
+    background-color: darkblue;
+    color: white;
     text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background-color: blue;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+main {
+    padding: 20px;
 }
 
 h2 {
@@ -16,6 +48,7 @@ h2 {
 
 p {
     font-size: 17px;
+    line-height: 1.5;
 }
 
 hr {
@@ -25,15 +58,25 @@ hr {
 ol, ul {
     background-color: white;
     border-radius: 5px;
+    padding: 20px 40px;
 }
 
 li {
     font-size: 16px;
+    margin: 8px 0;
 }
 
 img {
     border: 3px solid blue;
     border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.03);
+    border-radius: 50%;
 }
 
 a {
@@ -44,4 +87,68 @@ a {
 a:hover {
     color: red;
     text-decoration: underline;
+}
+
+button {
+    color: red;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    color: magenta;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    li {
+        font-size: 14px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+    }
 }
